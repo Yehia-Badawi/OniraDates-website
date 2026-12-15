@@ -1,0 +1,17 @@
+# Secrets & local config — never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets/
+config.local.*
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Build & dependency folders (if a build step is added later)
+node_modules/
+dist/
+*.log
